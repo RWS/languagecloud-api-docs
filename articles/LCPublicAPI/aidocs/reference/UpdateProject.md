@@ -308,7 +308,7 @@ properties:
 ```
 type: object
 properties:
-  - type: type: string enum: [user, group, vendorOrderTemplate, projectCreator]
+  - type: type: string enum: [user, group, vendorOrderTemplate, projectCreator, projectManager]
   - id: type: string
 ```
 
