@@ -29254,13 +29254,12 @@
               "user",
               "group",
               "vendorOrderTemplate",
-              "projectCreator",
-              "projectManager"
+              "projectCreator"
             ]
           },
           "id": {
             "type": "string",
-            "description": "The user, group or vendor identifier, depending on the type chosen. It is not required for `projectCreator` and `projectManager`."
+            "description": "The user, group or vendor identifier, depending on the type chosen. It is not required for `projectCreator`."
           }
         },
         "required": [
