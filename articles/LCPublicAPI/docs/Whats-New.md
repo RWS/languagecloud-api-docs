@@ -2,6 +2,13 @@
 
 </br> 
 
+## 07 December 2026
+- We will start enforcing the order of the parts in `multipart/form-data` requests, as specified in the API contract. Requests that send the parts in a different order will be rejected. The enforcement is scheduled at a minimum of six months from now. See [multipart considerations](../docs/How-to-multipart.md) for more details.
+- The [Get Verification Messages](../api/Public-API.v1-fv.html#/operations/GetVerificationMessages) endpoint now exposes the `segmentNumber` field.
+- You can now import a single translation memory file into multiple language directions with one request using the new [Import Translation Memory Batch](../api/Public-API.v1-fv.html#/operations/ImportTranslationMemoryBatch) endpoint. The request accepts a `languageDirections` array and returns an import identifier for each language direction. See [Translation Memory Import and Export](translation-memory/Translation-memory-import-export.md) for more details.
+- The [task-event](../api/Webhooks.v1-fv.html#/schemas/task-event) and [error-task-event](../api/Webhooks.v1-fv.html#/schemas/error-task-event) webhook payloads now include source and target language information in the task `input`, as `sourceLanguage` and `targetLanguage`, when available.
+- We fixed various bugs.
+
 ## 08 October 2026
 - You can now update your TM filters using the new [Update Translation Memory Filter Expression](../api/Public-API.v1-fv.html#/operations/UpdateTranslationMemoryFilterExpressions) endpoint.
 - You can get the verification messages of a target file version using the new [Get Verification Messages](../api/Public-API.v1-fv.html#/operations/GetVerificationMessages) endpoint.
