@@ -1,11 +1,12 @@
 ﻿# What's new
 
 </br> 
-
+ 
 ## 07 December 2026
 - We will start enforcing the order of the parts in `multipart/form-data` requests, as specified in the API contract. The enforcement will affect the [Add Source File](../api/Public-API.v1-fv.html#/operations/AddSourceFile) endpoint used to upload source files. Requests that send the parts in a different order will be rejected. The enforcement is scheduled at a minimum of six months from now. See [multipart considerations](../docs/How-to-multipart.md) for more details.
 - The [Get Verification Messages](../api/Public-API.v1-fv.html#/operations/GetVerificationMessages) endpoint now exposes the `segmentNumber` field.
 - The [task-event](../api/Webhooks.v1-fv.html#/schemas/task-event) and [error-task-event](../api/Webhooks.v1-fv.html#/schemas/error-task-event) webhook payloads now include source and target language information in the task `input`, as `sourceLanguage` and `targetLanguage`, when available.
+- You can now delete a language, or a single term, from a termbase entry using the new [Delete Termbase Entry Language](../api/Public-API.v1-fv.html#/operations/DeleteTermbaseEntryLanguage) and [Delete Termbase Entry Language Term](../api/Public-API.v1-fv.html#/operations/DeleteTermbaseEntryLanguageTerm) endpoints. If the deletion removes the last language or term of an entry, the entire entry is deleted.
 - We fixed various bugs.
 
 ## 08 October 2026
