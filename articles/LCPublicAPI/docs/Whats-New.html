@@ -81,7 +81,15 @@
             <article class="content wrap" id="_content" data-uid="">
 <h1 id="whats-new">What's new</h1>
 
-<br> 
+<br>
+<h2 id="07-december-2026">07 December 2026</h2>
+<ul>
+<li>We will start enforcing the order of the parts in <code>multipart/form-data</code> requests, as specified in the API contract. The enforcement will affect the <a href="../api/Public-API.v1-fv.html#/operations/AddSourceFile">Add Source File</a> endpoint used to upload source files. Requests that send the parts in a different order will be rejected. The enforcement is scheduled at a minimum of six months from now. See <a href="How-to-multipart.html">multipart considerations</a> for more details.</li>
+<li>The <a href="../api/Public-API.v1-fv.html#/operations/GetVerificationMessages">Get Verification Messages</a> endpoint now exposes the <code>segmentNumber</code> field.</li>
+<li>The <a href="../api/Webhooks.v1-fv.html#/schemas/task-event">task-event</a> and <a href="../api/Webhooks.v1-fv.html#/schemas/error-task-event">error-task-event</a> webhook payloads now include source and target language information in the task <code>input</code>, as <code>sourceLanguage</code> and <code>targetLanguage</code>, when available.</li>
+<li>You can now delete a language, or a single term, from a termbase entry using the new <a href="../api/Public-API.v1-fv.html#/operations/DeleteTermbaseEntryLanguage">Delete Termbase Entry Language</a> and <a href="../api/Public-API.v1-fv.html#/operations/DeleteTermbaseEntryLanguageTerm">Delete Termbase Entry Language Term</a> endpoints. If the deletion removes the last language or term of an entry, the entire entry is deleted.</li>
+<li>We fixed various bugs.</li>
+</ul>
 <h2 id="08-october-2026">08 October 2026</h2>
 <ul>
 <li>You can now update your TM filters using the new <a href="../api/Public-API.v1-fv.html#/operations/UpdateTranslationMemoryFilterExpressions">Update Translation Memory Filter Expression</a> endpoint.</li>
