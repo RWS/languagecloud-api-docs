@@ -1,7 +1,7 @@
 ﻿# What's new
 
-</br> 
- 
+</br>
+
 ## 07 December 2026
 - We will start enforcing the order of the parts in `multipart/form-data` requests, as specified in the API contract. The enforcement will affect the [Add Source File](../api/Public-API.v1-fv.html#/operations/AddSourceFile) endpoint used to upload source files. Requests that send the parts in a different order will be rejected. The enforcement is scheduled at a minimum of six months from now. See [multipart considerations](../docs/How-to-multipart.md) for more details.
 - The [Get Verification Messages](../api/Public-API.v1-fv.html#/operations/GetVerificationMessages) endpoint now exposes the `segmentNumber` field.
