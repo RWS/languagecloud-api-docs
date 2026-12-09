@@ -1,6 +1,6 @@
 # What's New
 
-## November 2026
+## December 2026
 
 - As a security fix we're implementing token refresh propagation in `trados-ui-extensibility` so your apps stay authenticated without user intervention.
 
