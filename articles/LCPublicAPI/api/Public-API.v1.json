@@ -30624,6 +30624,7 @@
           "type": {
             "type": "string",
             "enum": [
+              "projectManager",
               "user",
               "group",
               "vendorOrderTemplate",
@@ -30720,7 +30721,8 @@
               "project",
               "sourceFile",
               "targetFile",
-              "languageDirection"
+              "languageDirection",
+              "vendorOrder"
             ]
           },
           "project": {
